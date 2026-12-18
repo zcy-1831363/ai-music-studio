@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 音乐工作室"
+  short_description: "按参考曲拆解听感，改编公版乐谱，制作分轨、轮奏试听与游戏配乐"
+  default_prompt: "用 $ai-music-studio 分析我上传的参考曲，选适合的公版乐谱改编，先给我能直接听的版本。"
